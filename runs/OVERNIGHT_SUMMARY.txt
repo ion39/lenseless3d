@@ -1,0 +1,29 @@
+
+### Overnight summary (2026-11-04 01:44)
+- pj_dc_only: best val score 0.8394 | val before: PSNR 27.11 SSIM 0.7753 score 0.8394
+- pj_dc_joint: best val score 0.8383 | val before: PSNR 27.10 SSIM 0.7755 score 0.8394
+- pj_dc_joint val curve:
+  - val step 250: PSNR 27.00 SSIM 0.7721 score 0.8360 | sigma [1
+  - val step 500: PSNR 26.99 SSIM 0.7714 score 0.8354 | sigma [7
+  - val step 750: PSNR 27.06 SSIM 0.7747 score 0.8383 | sigma [8
+  - val step 1000: PSNR 27.04 SSIM 0.7736 score 0.8375 | sigma [
+  - val step 1250: PSNR 27.07 SSIM 0.7737 score 0.8380 | sigma [
+  - val step 1500: PSNR 27.07 SSIM 0.7739 score 0.8382 | sigma [
+- CSVs written today:
+  - submission_ens4_pf_rooms_u900_obj_dn5.csv (19:02)
+  - submission_ens4_pj_dc_joint_rooms_u900_obj_dn5.csv (01:43)
+  - submission_ens4_pj_dc_only_rooms_u900_obj_dn5.csv (00:09)
+  - submission_ens4_pj_rooms_u900_obj_dn5.csv (20:18)
+  - submission_ens8_pf_rooms_u900_obj_dn5.csv (22:14)
+  - submission_pj_dc_joint_tta4_dn5.csv (00:55)
+  - submission_pj_dc_only_tta4_dn5.csv (23:21)
+  - submission_post_frozen_rooms_u900_objects_tta4_dn5.csv (17:17)
+  - submission_post_joint_rooms_u900_objects_tta4_dn5.csv (17:41)
+  - submission_post_joint_tta4_dn5.csv (17:40)
+- render counts (expect 64):
+  - renders_ens4_pj_rooms_u900_obj_dn5: 64
+  - renders_ens8_pf_rooms_u900_obj_dn5: 64
+  - renders_pj_dc_only_tta4_dn5: 64
+  - renders_pj_dc_joint_tta4_dn5: 64
+  - renders_ens4_pj_dc_only_rooms_u900_obj_dn5: 64
+  - renders_ens4_pj_dc_joint_rooms_u900_obj_dn5: 64

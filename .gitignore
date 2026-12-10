@@ -1,0 +1,20 @@
+# Whitelist: only code, scripts and docs are tracked.
+# Data, renders, submissions, weights, decks and logs stay local.
+/*
+!/.gitignore
+!/README.md
+!/RESULTS.md
+!/Lensless3DGS_script.md
+!/*.sh
+!/lgs/
+!/runs/
+/runs/*
+!/runs/*.sh
+!/runs/OVERNIGHT_SUMMARY.txt
+!/runs/ppt/
+/runs/ppt/*
+!/runs/ppt/*.py
+!/runs/ppt/*.js
+!/runs/ppt/*.sh
+__pycache__/
+*.pyc
